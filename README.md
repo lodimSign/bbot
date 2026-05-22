@@ -25,7 +25,7 @@ bbot/
 
 ```bash
 # GitHub 원격 저장소에서 가져오기
-node scripts/sync-agents.js --username=깃허브유저명
+node scripts/sync-agents.js --username=lodimSign
 
 # 로컬 bbot-template 폴더에서 복사 (오프라인/초기 설정)
 node scripts/sync-agents.js
